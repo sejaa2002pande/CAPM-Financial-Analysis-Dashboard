@@ -4,6 +4,14 @@ _Building an interactive financial analytics dashboard using **Python**, **Strea
 
 ---
 
+## 🌐 Live Demo
+
+🚀 **Try the Application Here**
+
+👉 https://capm-financial-analysis-dashboard.streamlit.app/
+
+---
+
 ## 📌 Table of Contents
 
 - <a href="#overview">Overview</a>
